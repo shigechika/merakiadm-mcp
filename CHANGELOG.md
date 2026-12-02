@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.2](https://github.com/shigechika/merakiadm-mcp/compare/v0.0.1...v0.0.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#5](https://github.com/shigechika/merakiadm-mcp/issues/5)) ([6cb84de](https://github.com/shigechika/merakiadm-mcp/commit/6cb84dec2cc76d888bc8cd5fcc61833fa7238e6c))
+
 ## 0.0.1 (2026-11-26)
 
 
